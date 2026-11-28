@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the companion commit and the frozen Tonmick World source."
+title: "Survey Reasoning with Statistics: Public Companion (Development)"
+authors:
+  - family-names: Karlson
+    given-names: Nicholas Elliott
+version: "0.1.0-development"
+date-released: 2026-11-27
+url: "https://github.com/nicholaskarlson/survey"
+license: CC-BY-4.0
+abstract: "Synthetic Tonmick World cohort-1 survey design and ordinary records with independently checked Unit 1 calculations."

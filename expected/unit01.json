@@ -1,0 +1,24 @@
+{
+  "estimator": "two_stage_HT_known_N_SYG_stage1_stage2_zero_for_stratum_indicator",
+  "printed_rounding": "percentages=2 decimals; HT total and total variance=3 decimals; unrounded values below authoritative",
+  "source_version": "Tonmick World v1.0.0",
+  "target": "cohort1_40_colleges_part_time_at_entry_known_N",
+  "values": {
+    "certainty_colleges": 2,
+    "design_se_share": 0.015488262286514969,
+    "ht_part_time_total": 16027.385550993924,
+    "ht_share": 0.25372634167606894,
+    "invited_n": 1600,
+    "invited_part_time": 640,
+    "invited_share": 0.4,
+    "observed_gap_share": 0.012670743905045656,
+    "population_n": 63168,
+    "population_part_time": 15227,
+    "population_share": 0.2410555977710233,
+    "respondent_share": 0.36833470057424117,
+    "respondents_n": 1219,
+    "respondents_part_time": 449,
+    "selected_colleges": 16,
+    "syg_variance_total": 957193.2833801494
+  }
+}
