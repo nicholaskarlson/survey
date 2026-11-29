@@ -25,6 +25,20 @@ with tempfile.TemporaryDirectory() as temp:
     bad = call(copy)
     assert bad.returncode and "source hash mismatch" in bad.stderr
     data.write_bytes(original)
+    real = copy / "data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv"
+    original_real = real.read_bytes()
+    real.write_bytes(original_real + b"\n")
+    bad = subprocess.run([sys.executable, str(copy / "scripts/verify_real.py")],
+                         capture_output=True, text=True)
+    assert bad.returncode and "source hash mismatch" in bad.stderr
+    real.write_bytes(original_real)
+    follow = copy / "data/anchor/followup_long.csv"
+    original_follow = follow.read_bytes()
+    follow.write_bytes(original_follow + b"\n")
+    bad = subprocess.run([sys.executable, str(copy / "scripts/check_release.py")],
+                         capture_output=True, text=True)
+    assert bad.returncode and "source hash mismatch" in bad.stderr
+    follow.write_bytes(original_follow)
     expected = copy / "expected/unit01.json"
     record = json.loads(expected.read_text())
     record["values"]["ht_share"] += 0.01
@@ -37,4 +51,4 @@ with tempfile.TemporaryDirectory() as temp:
     bad = subprocess.run([sys.executable, str(copy / "scripts/check_release.py")],
                          capture_output=True, text=True)
     assert bad.returncode and "allowlist" in bad.stderr
-print("BOOK15_PUBLIC_REFUSALS_OK source estimate allowlist")
+print("BOOK15_PUBLIC_REFUSALS_OK synthetic real followup estimate allowlist")

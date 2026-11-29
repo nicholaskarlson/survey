@@ -11,8 +11,8 @@
 | 7 Small groups | Frame and respondent demographics, regional/college IDs | Support and precision thresholds; full-design domain variance |
 | 8 Survey regression | Entry survey, frame covariates and weights | Define outcome/target; model and design variance |
 | 9 Design or model | Known frame auxiliaries and actual sample | Explicit model-dependent comparator and diagnostics |
-| 10 Nonresponse, coverage, mode | Baseline response, item missingness and mode | Additional ordinary follow-up/cohort-2 files can be reviewed in a later release |
+| 10 Nonresponse, coverage, mode | Baseline response, item missingness and mode; three-wave `followup_long.csv` for the fixed entry-respondent cohort | Do not treat a split form as ordinary item refusal or cohort 2 as month-12 follow-up |
 | 11 Volunteer samples | No volunteer panel in this release or the supplied World ordinary data | Independent labelled fixture or separately approved append-only source |
-| 12 Reporting claims | Verified Unit 1 example and public audit machinery | Full book-unit receipts and editorial review |
+| 12 Reporting claims | Verified Unit 1 example, real NHANES adult/subgroup reproduction and public audit machinery | Full book-unit receipts and editorial review remain in the private book |
 
-The public root currently exports eight source files. Other ordinary World files (anchor follow-up and cohort 2) exist but require a later positive release review; no private or hidden files are implicitly included.
+The public root exports nine ordinary fictional World files plus three separately attributed real NCHS files. The four cohort-2 ordinary files and any hidden/author-only source are excluded. Units 3, 7 and 8 draw on the released NHANES extract; the private book's full estimator code and manuscript are not public in this data release.

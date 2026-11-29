@@ -93,3 +93,54 @@ data/population/registry_totals_c1.csv,withdrawn_12,count,Entrants who withdrew 
 data/population/registry_totals_c1.csv,transferred_12,count,Entrants who transferred out by 12 months
 data/population/registry_totals_c1.csv,gpa12_mean,0 to 4,Mean of recorded 12-month grade averages
 data/population/registry_totals_c1.csv,gpa12_n,count,Entrants with a recorded 12-month grade average
+data/anchor/followup_long.csv,student_id,id,Synthetic cohort-1 respondent identifier joined to entry baseline
+data/anchor/followup_long.csv,wave_month,"3, 6, 12",Months after entry
+data/anchor/followup_long.csv,responded,0/1,1 = returned the follow-up survey
+data/anchor/followup_long.csv,mode,category,online or paper; blank if no response
+data/anchor/followup_long.csv,form,0 to 3,"Three-form planned-missingness version at 6 months (1 omits wb3 and st3, 2 omits wb4 and st4, 3 omits wb5 and st5); 0 otherwise"
+data/anchor/followup_long.csv,wb1,1 to 5,Wellbeing item 1; 5 = strongly agree
+data/anchor/followup_long.csv,wb2,1 to 5,Wellbeing item 2; 5 = strongly agree
+data/anchor/followup_long.csv,wb3,1 to 5,Wellbeing item 3; 5 = strongly agree
+data/anchor/followup_long.csv,wb4,1 to 5,Wellbeing item 4; 5 = strongly agree; reverse-keyed: recode as 6 minus the value
+data/anchor/followup_long.csv,wb5,1 to 5,Wellbeing item 5; 5 = strongly agree; weakest loading item
+data/anchor/followup_long.csv,st1,1 to 5,Stress item 1; 5 = strongly agree
+data/anchor/followup_long.csv,st2,1 to 5,Stress item 2; 5 = strongly agree; scored higher on paper than online at the same stress level
+data/anchor/followup_long.csv,st3,1 to 5,Stress item 3; 5 = strongly agree
+data/anchor/followup_long.csv,st4,1 to 5,Stress item 4; 5 = strongly agree; reverse-keyed: recode as 6 minus the value
+data/anchor/followup_long.csv,st5,1 to 5,Stress item 5; 5 = strongly agree
+data/anchor/followup_long.csv,intention_leave,0/1,"Y*: at 3 months, 1 = says they intend to leave before the year ends; blank at other waves or if no response"
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,SEQN,see source codebook,Public NCHS participant sequence number
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,RIDAGEYR,see source codebook,Age in years; public top-coded at 80+
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,RIAGENDR,see source codebook,NCHS public sex code
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DMDEDUC2,see source codebook,Education code; see official codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,WTMEC2YR,see source codebook,2-year MEC examination weight
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,SDMVSTRA,see source codebook,Masked design stratum
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,SDMVPSU,see source codebook,Masked design PSU
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ010,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ020,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ030,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ040,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ050,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ060,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ070,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ080,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ090,see source codebook,Public raw NCHS depression screener item; see DPQ_L codebook
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ010_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ020_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ030_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ040_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ050_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ060_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ070_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ080_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,DPQ090_clean,see source codebook,DPQ item recoded 0-3 if valid; otherwise blank
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,in_dpq_file,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,eligible_adult_18p,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,eligible_adult_20p,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,pos_mec_weight,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,dpq_valid_items,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,dpq_complete_9,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,phq9_total,see source codebook,Sum of nine valid 0-3 items; blank if incomplete
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,phq9_ge_10,see source codebook,Indicator for a complete 9-item symptom screen at least 10; not diagnosis
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,domain_primary_adult_phq9,see source codebook,Adult 18+ positive MEC weight complete-case domain
+data/real/nhanes_2021_2023/derived/nhanes_2021_2023_design_dpq.csv,domain_adult20_educ_phq9,see source codebook,Book 15 derived audit/eligibility flag; see data/NHANES_FIELDS.md
