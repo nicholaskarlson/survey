@@ -16,3 +16,5 @@
 | 12 Reporting claims | Verified Unit 1 example, real NHANES adult/subgroup reproduction and public audit machinery | Full book-unit receipts and editorial review remain in the private book |
 
 The public root exports nine ordinary fictional World files plus three separately attributed real NCHS files. The four cohort-2 ordinary files and any hidden/author-only source are excluded. Units 3, 7 and 8 draw on the released NHANES extract; the private book's full estimator code and manuscript are not public in this data release.
+
+The v0.3 public toy route checks Start Here F0–F2, F7 and F11 on separate tiny constructed frames. It neither makes Unit 11’s private deterministic filter roster a public volunteer sample nor expands this companion to the full twelve-unit analytical code.

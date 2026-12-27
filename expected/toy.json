@@ -1,0 +1,38 @@
+{
+  "claim_boundary": {
+    "F0_F2": "constructed known frame and exact SRS, no Tonmick estimate",
+    "F11": "fixed selection, no probability-design SE or observed volunteer claim",
+    "F7": "constructed PPSWOR, no Tonmick pair chances or SE"
+  },
+  "metric": {
+    "F0_F2": {
+      "design_var": 4.666666666666667,
+      "school_truth": 2.25,
+      "school_weighted": 2.25,
+      "srs_samples": 15,
+      "srs_truth": 7.0
+    },
+    "F11": {
+      "balanced_missing_mean": 4.5,
+      "frame_mean": 4.5,
+      "frame_sd": 2.29128784747792,
+      "high_missing_mean": 3.5
+    },
+    "F7": {
+      "marked_estimate": 11.875,
+      "marked_vhat": 0.234375,
+      "pi_B": 0.4444444444444444,
+      "q_BD": 0.3333333333333333,
+      "truth": 10.0,
+      "wor_mean": 10.0,
+      "wor_mean_vhat": 1.8749999999999996,
+      "wor_variance": 1.875
+    }
+  },
+  "private_record_sha256": {
+    "nonprob_expected.json": "8a62d054bf4424ac56fdc04c850bae1542edfd2d73bd99f1d8062900446cfab3",
+    "pps_expected.json": "b9c59394344304ac6e971a012949ccb425c3b671037f50eedae6f8e14a96a570",
+    "start_here_expected.json": "e34d14a9c462097fcb73dbb1fcd0755f6e859f6b755d3f927b100c0bc3540d65"
+  },
+  "scope": "four wholly constructed toy CSVs; no original Tonmick records or NHANES rows added"
+}

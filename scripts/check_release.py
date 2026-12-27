@@ -19,6 +19,11 @@ ALLOWED = {
     "requirements-local.txt", "scripts/check_release.py",
     "scripts/refusal_tests.py", "scripts/verify.py",
     "scripts/verify_real.py",
+    "expected/toy.json", "scripts/verify_toy.py", "scripts/toy_refusal_tests.py",
+    "data/toy/README.md", "examples/toy/start_here_scalar.py",
+    "examples/toy/start_here_numpy.py", "examples/toy/pps_scalar.py",
+    "examples/toy/pps_numpy.py", "examples/toy/nonprob_scalar.py",
+    "examples/toy/nonprob_numpy.py",
 }
 
 
@@ -30,14 +35,18 @@ def read(path):
 def check():
     release = json.loads((ROOT / "RELEASE_FILES.json").read_text())
     hashes = release["data_sha256"]
-    assert release["version"] == "0.2.0-development"
+    assert release["version"] == "0.3.0-development"
     assert release["world"] == "Tonmick World v1.0.0"
     assert len(hashes) == 12 and len(release["fields"]) == 10
     assert set(release["fields"]) == set(hashes) - {
         "data/real/nhanes_2021_2023/raw/DEMO_L.xpt",
         "data/real/nhanes_2021_2023/raw/DPQ_L.xpt"}
     assert all(name.startswith(("data/anchor/", "data/population/", "data/real/nhanes_2021_2023/")) for name in hashes)
-    expected_paths = ALLOWED | set(hashes)
+    toy = release["toy_sha256"]
+    assert set(toy) == {"data/toy/school_cells.csv", "data/toy/srs_six.csv",
+                        "data/toy/pps_four.csv", "data/toy/nonprobability_eight.csv"}
+    assert set(release["toy_fields"]) == set(toy)
+    expected_paths = ALLOWED | set(hashes) | set(toy)
     actual = set()
     for path in ROOT.rglob("*"):
         relative = path.relative_to(ROOT)
@@ -49,7 +58,8 @@ def check():
             actual.add(relative.as_posix())
     assert actual == expected_paths, ("public release allowlist", sorted(actual ^ expected_paths))
     sums = (ROOT / "data/SHA256SUMS.txt").read_text().splitlines()
-    assert sums == [f"{hashes[name]}  {name.removeprefix('data/')}" for name in sorted(hashes)], "SHA256SUMS differs"
+    all_hashes = hashes | toy
+    assert sums == [f"{all_hashes[name]}  {name.removeprefix('data/')}" for name in sorted(all_hashes)], "SHA256SUMS differs"
     dictionary = read("data/DICTIONARY.csv")
     assert len(dictionary) == sum(len(f) for f in release["fields"].values())
     assert {(r["file"], r["variable"]) for r in dictionary} == {
@@ -60,6 +70,10 @@ def check():
         if name in release["fields"]:
             with path.open(newline="", encoding="utf-8") as stream:
                 assert next(csv.reader(stream)) == release["fields"][name], ("columns changed", name)
+    for name, digest in toy.items():
+        assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, ("toy source hash mismatch", name)
+        with (ROOT / name).open(newline="", encoding="utf-8") as stream:
+            assert next(csv.reader(stream)) == release["toy_fields"][name], ("toy columns changed", name)
     frame = read("data/population/frame_c1.csv")
     colleges = read("data/population/colleges.csv")
     totals = read("data/population/registry_totals_c1.csv")
@@ -103,7 +117,7 @@ def check():
             marginal = sum(float(r["pi_joint"]) for r in joint
                            if college["college_id"] in (r["college_a"], r["college_b"]))
             assert abs(marginal - 3 * float(college["pi_college"])) < 5e-8
-    print("BOOK15_PUBLIC_RELEASE_OK files=12 synthetic=9 nhanes=3 frame=63168 invited=1600 respondents=1219")
+    print("BOOK15_PUBLIC_RELEASE_OK files=16 original_synthetic=9 nhanes=3 new_toy=4 frame=63168 invited=1600 respondents=1219")
 
 
 if __name__ == "__main__":
