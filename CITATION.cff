@@ -4,7 +4,6 @@ title: "Survey Reasoning with Statistics: Public Companion (Development)"
 authors:
   - family-names: Karlson
     given-names: Nicholas Elliott
-version: "0.2.0-development"
-date-released: 2026-11-29
+version: "0.3.0-development"
 url: "https://github.com/nicholaskarlson/survey"
-abstract: "Fictional Tonmick survey data and separately attributed real NCHS NHANES public-use data, with reproducible design and screen checks. File-specific terms are in LICENSES.md."
+abstract: "Fictional Tonmick survey data and separately attributed real NCHS NHANES public-use data, with reproducible design, screen and constructed toy checks. File-specific terms are in LICENSES.md."

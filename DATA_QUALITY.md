@@ -16,3 +16,7 @@ The frozen fictional source has coherent keys and strong instructional coverage 
 **Remaining gaps.** No ordinary all-entrant stress outcome or observed volunteer panel is available. The 18 jackknife columns lack a certified design scale for response-adjusted estimates. Sixteen selected colleges and four regions can give thin support for small domains. The private book contains twelve developed units and a claim ledger, but no KDP 8.5×11 print or reflowable Kindle master is approved. This public data release does not reproduce every private estimator.
 
 **Priority.** Confirm release CI and source hashes, then expand public examples to cover each final book unit after specialist review. Preserve real-versus-fictional labels and the inference ceiling of response-adjusted and nonprobability examples. Do not use hidden simulator truth as observed data.
+
+## v0.3 constructed teaching frames
+
+The four tiny `data/toy/` CSVs have a separate positive list, source hashes and scalar/NumPy calculation routes. They are deliberately complete artificial frames, with F11 fixed flags chosen for illustration. Their numerical truth audits do not measure sampling or response quality of the original Tonmick World or the real NHANES survey. No new person-level ordinary or real row was added.

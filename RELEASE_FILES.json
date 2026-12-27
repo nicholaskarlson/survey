@@ -190,6 +190,39 @@
     "source": "NCHS NHANES August 2021-August 2023 public-use DEMO_L and DPQ_L"
   },
   "source_frozen": "2026-10-04",
-  "version": "0.2.0-development",
+  "toy_fields": {
+    "data/toy/nonprobability_eight.csv": [
+      "id",
+      "group",
+      "y",
+      "high",
+      "balanced"
+    ],
+    "data/toy/pps_four.csv": [
+      "unit",
+      "size",
+      "y",
+      "certainty",
+      "marked"
+    ],
+    "data/toy/school_cells.csv": [
+      "school",
+      "group",
+      "population_count",
+      "invited_count",
+      "outcome"
+    ],
+    "data/toy/srs_six.csv": [
+      "id",
+      "outcome"
+    ]
+  },
+  "toy_sha256": {
+    "data/toy/nonprobability_eight.csv": "aa93eb219e7082fdcd0aa7381ce4d25503b77b49c6c6e11ef4504aa340dbcf84",
+    "data/toy/pps_four.csv": "94fd82f4f250588909af7734eb90cb666687f4401963e14b18928b5cb4ae6c0e",
+    "data/toy/school_cells.csv": "0415f6b940c3b57a3ffb023185515e1da6139b47fd265f4cb46ac689d02b37c3",
+    "data/toy/srs_six.csv": "092581f0cae55e99745dc0b0d8f61fd974eb7258d371cc5c928c6d676282766e"
+  },
+  "version": "0.3.0-development",
   "world": "Tonmick World v1.0.0"
 }
